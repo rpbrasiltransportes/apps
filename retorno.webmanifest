@@ -1,0 +1,24 @@
+{
+ "id": "./retorno",
+ "name": "Frete Retorno",
+ "short_name": "Frete Retorno",
+ "start_url": "./retorno.html?abrir=1",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#22356F",
+ "theme_color": "#22356F",
+ "icons": [
+  {
+   "src": "retorno-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "retorno-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
